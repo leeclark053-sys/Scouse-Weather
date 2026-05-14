@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Scouse Sky</title>
+  <meta name="theme-color" content="#07111f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Scouse Sky" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Liverpool personal forecast</p>
+        <h1>Scouse Sky</h1>
+      </div>
+      <button id="refreshBtn" class="refresh" aria-label="Refresh weather">↻</button>
+    </header>
+
+    <main>
+      <section class="card main-card" id="mainCard">
+        <div class="status-row">
+          <div id="weatherIcon" class="weather-icon">🌦️</div>
+          <div>
+            <p id="condition" class="condition">Loading forecast…</p>
+            <p id="summary" class="summary">Checking if you need a coat, la.</p>
+          </div>
+        </div>
+
+        <div class="temp-row">
+          <div>
+            <span id="temp" class="temp">--</span><span class="degree">°C</span>
+            <p id="feels" class="muted">Feels like --°C</p>
+          </div>
+          <div class="rain-pill">
+            <span id="rainChance">--%</span>
+            <small>rain risk</small>
+          </div>
+        </div>
+
+        <div class="advice-grid">
+          <div class="advice primary" id="coatAdvice">🧥 Coat?</div>
+          <div class="advice" id="umbrellaAdvice">☂️ Umbrella?</div>
+        </div>
+      </section>
+
+      <section class="card now-grid">
+        <div><span id="wind">-- mph</span><small>Wind</small></div>
+        <div><span id="gusts">-- mph</span><small>Gusts</small></div>
+        <div><span id="humidity">--%</span><small>Humidity</small></div>
+        <div><span id="uv">--</span><small>UV</small></div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">
+          <h2>Real life scores</h2>
+          <p>Simple yes/no style guidance</p>
+        </div>
+        <div class="score-list">
+          <div class="score"><span>🚗 Wash the car</span><strong id="carScore">--</strong></div>
+          <div class="score"><span>🌱 Cut the grass</span><strong id="grassScore">--</strong></div>
+          <div class="score"><span>👕 Dry washing outside</span><strong id="dryingScore">--</strong></div>
+          <div class="score"><span>🚶 Go for a walk</span><strong id="walkScore">--</strong></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-title">
+          <h2>Next 12 hours</h2>
+          <p>Tap refresh for latest data</p>
+        </div>
+        <div id="hourly" class="hourly"></div>
+      </section>
+
+      <section class="card small-print">
+        <h2>Forecast engine</h2>
+        <p>Uses Open‑Meteo live forecast data for Liverpool. The app blends rain probability, precipitation, wind and temperature into simple advice.</p>
+        <p id="updated">Last updated: --</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

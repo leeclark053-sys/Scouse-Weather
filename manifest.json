@@ -1,0 +1,14 @@
+{
+  "name": "Scouse Sky",
+  "short_name": "Scouse Sky",
+  "description": "Liverpool weather made simple: sun, rain, coat and umbrella advice.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#06101e",
+  "theme_color": "#07111f",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
